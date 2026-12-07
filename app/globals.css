@@ -10,6 +10,8 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --color-muted: var(--color-slate-400);
+  --color-field-border: var(--color-slate-500);
 }
 
 html {

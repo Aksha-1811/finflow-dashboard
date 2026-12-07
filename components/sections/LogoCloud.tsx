@@ -13,7 +13,7 @@ export function LogoCloud() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="text-center text-sm font-medium uppercase tracking-wider text-slate-500"
+          className="text-center text-sm font-medium uppercase tracking-wider text-muted"
         >
           Trusted by finance teams at
         </motion.p>

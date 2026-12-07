@@ -94,7 +94,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-slate-800/50 pt-8 sm:flex-row">
-          <p className="text-sm text-slate-500">
+          <p className="text-sm text-muted">
             © {new Date().getFullYear()} {SITE.name}. All rights reserved.
           </p>
           <nav className="flex items-center gap-6">
@@ -102,7 +102,7 @@ export function Footer() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm text-slate-500 transition-colors hover:text-slate-300"
+                className="text-sm text-muted transition-colors hover:text-slate-300"
               >
                 {link.label}
               </Link>

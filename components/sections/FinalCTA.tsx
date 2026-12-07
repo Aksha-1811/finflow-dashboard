@@ -37,7 +37,7 @@ export function FinalCTA() {
               type="email"
               required
               placeholder="Work email"
-              className="w-full flex-1 rounded-lg border border-slate-700/50 bg-slate-900/50 px-4 py-2.5 text-sm text-white placeholder:text-slate-500 focus:border-emerald-500 focus:outline-none focus:ring-1 focus:ring-emerald-500"
+              className="w-full flex-1 rounded-lg border border-field-border bg-slate-900/50 px-4 py-2.5 text-sm text-white placeholder:text-muted focus:border-emerald-500 focus:outline-none focus:ring-1 focus:ring-emerald-500"
             />
             <Button type="submit" variant="primary" className="w-full sm:w-auto">
               Get started
@@ -45,7 +45,7 @@ export function FinalCTA() {
             </Button>
           </form>
 
-          <p className="mt-4 text-xs text-slate-500">
+          <p className="mt-4 text-xs text-muted">
             Free on the Startup plan. Upgrade any time.
           </p>
         </motion.div>
